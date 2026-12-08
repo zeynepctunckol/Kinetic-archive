@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KINETIC ARCHIVE — Visual Art Editions & Collector Studio</title>
+  <title>NOIR STUDIO — Digital Creative Agency | Branding, Design &amp; Growth</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-main: #090814;
-      --bg-card: #131126;
-      --bg-elevated: #1B1836;
-      --border: rgba(255, 255, 255, 0.12);
-      --text-primary: #FAF8F2;
-      --text-secondary: #B4B0CA;
-      --violet: #8B5CF6;
-      --coral: #FF5E5B;
-      --cyan: #22D3EE;
-      --amber: #F59E0B;
+      --bg-main: #070709;
+      --bg-card: #101015;
+      --bg-elevated: #171720;
+      --border: rgba(255, 255, 255, 0.11);
+      --text-primary: #F7F6F2;
+      --text-secondary: #A1A1B5;
+      --accent-lime: #D9F99D;
+      --accent-crimson: #FF4D4D;
+      --accent-cobalt: #38BDF8;
+      --accent-violet: #A78BFA;
       --emerald: #10B981;
     }
 
@@ -32,9 +32,9 @@
       line-height: 1.6;
       overflow-x: hidden;
       background-image:
-        radial-gradient(circle at 10% 10%, rgba(139, 92, 246, 0.25), transparent 36%),
-        radial-gradient(circle at 90% 18%, rgba(255, 94, 91, 0.22), transparent 34%),
-        radial-gradient(circle at 50% 85%, rgba(34, 211, 238, 0.16), transparent 40%);
+        radial-gradient(circle at 12% 8%, rgba(217, 249, 157, 0.08), transparent 36%),
+        radial-gradient(circle at 88% 15%, rgba(56, 189, 248, 0.1), transparent 34%),
+        radial-gradient(circle at 50% 90%, rgba(167, 139, 250, 0.09), transparent 40%);
     }
 
     /* Toast Notification */
@@ -42,16 +42,16 @@
       position: fixed;
       bottom: 24px;
       right: 24px;
-      z-index: 200;
-      background: linear-gradient(135deg, #1E1B4B, #311042);
-      border: 1px solid var(--cyan);
-      color: #fff;
+      z-index: 260;
+      background: #14141D;
+      border: 1px solid var(--accent-lime);
+      color: var(--text-primary);
       padding: 14px 20px;
       border-radius: 14px;
       font-size: 0.9rem;
       font-weight: 600;
-      box-shadow: 0 18px 40px rgba(0,0,0,0.6);
-      transform: translateY(120px);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.75);
+      transform: translateY(130px);
       opacity: 0;
       transition: all 0.3s ease;
     }
@@ -63,12 +63,12 @@
       top: 0;
       z-index: 60;
       backdrop-filter: blur(18px);
-      background: rgba(9, 8, 20, 0.86);
+      background: rgba(7, 7, 9, 0.88);
       border-bottom: 1px solid var(--border);
     }
 
     .nav-container {
-      max-width: 1220px;
+      max-width: 1240px;
       margin: 0 auto;
       padding: 15px 24px;
       display: flex;
@@ -81,27 +81,26 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      font-family: 'Playfair Display', serif;
-      font-weight: 700;
-      font-size: 1.35rem;
-      letter-spacing: 0.06em;
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.65rem;
+      letter-spacing: 0.08em;
       color: var(--text-primary);
       text-decoration: none;
     }
 
-    .logo-orb {
-      width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      background: conic-gradient(from 45deg, var(--coral), var(--amber), var(--cyan), var(--violet), var(--coral));
-      box-shadow: 0 0 16px rgba(255, 94, 91, 0.7);
+    .logo-mark {
+      width: 12px;
+      height: 12px;
+      background: var(--accent-lime);
+      transform: rotate(45deg);
+      box-shadow: 0 0 14px rgba(217, 249, 157, 0.65);
     }
 
     nav ul { display: flex; list-style: none; gap: 22px; }
     nav a {
       color: var(--text-secondary);
       text-decoration: none;
-      font-size: 0.89rem;
+      font-size: 0.88rem;
       font-weight: 500;
       transition: color 0.2s;
     }
@@ -110,12 +109,12 @@
     .nav-actions { display: flex; align-items: center; gap: 10px; }
 
     .nav-pill {
-      background: rgba(255, 255, 255, 0.07);
+      background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--border);
       color: var(--text-primary);
       padding: 8px 14px;
       border-radius: 999px;
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
@@ -124,36 +123,49 @@
       gap: 7px;
       transition: all 0.2s;
     }
-    .nav-pill:hover { border-color: var(--cyan); background: rgba(34, 211, 238, 0.14); }
+    .nav-pill:hover { border-color: var(--accent-lime); background: rgba(217, 249, 157, 0.1); }
 
     .member-pill {
-      background: rgba(139, 92, 246, 0.2);
-      border: 1px solid rgba(139, 92, 246, 0.5);
-      color: #DDD6FE;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #BAE6FD;
     }
 
-    .manager-pill {
-      background: rgba(245, 158, 11, 0.16);
-      border: 1px solid rgba(245, 158, 11, 0.45);
-      color: #FDE68A;
+    .director-pill {
+      background: rgba(217, 249, 157, 0.14);
+      border: 1px solid rgba(217, 249, 157, 0.45);
+      color: var(--accent-lime);
     }
 
     .bag-count {
-      background: linear-gradient(135deg, var(--coral), var(--violet));
-      color: #fff;
+      background: var(--accent-lime);
+      color: #09090B;
       font-size: 0.74rem;
-      font-weight: 700;
+      font-weight: 800;
       padding: 2px 8px;
       border-radius: 999px;
     }
 
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: pulseDot 1.6s infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.5; }
+    }
+
     /* Hero */
     .hero {
-      max-width: 1220px;
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 58px 24px 44px;
+      padding: 60px 24px 48px;
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-columns: 1.08fr 0.92fr;
       gap: 44px;
       align-items: center;
     }
@@ -164,98 +176,96 @@
       gap: 8px;
       padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(255, 94, 91, 0.14);
-      border: 1px solid rgba(255, 94, 91, 0.42);
-      color: #FECACA;
-      font-size: 0.78rem;
+      background: rgba(217, 249, 157, 0.1);
+      border: 1px solid rgba(217, 249, 157, 0.35);
+      color: var(--accent-lime);
+      font-size: 0.76rem;
       font-weight: 700;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       margin-bottom: 18px;
     }
 
     h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.4rem, 4.4vw, 3.9rem);
-      line-height: 1.08;
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      line-height: 1.02;
+      font-weight: 400;
       margin-bottom: 18px;
     }
 
-    .gradient-text {
-      background: linear-gradient(120deg, #FF5E5B 0%, #F59E0B 48%, #22D3EE 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .hero-italic {
+      font-style: italic;
+      color: var(--accent-lime);
     }
 
     .hero p {
       color: var(--text-secondary);
       font-size: 1.02rem;
-      max-width: 530px;
-      margin-bottom: 26px;
+      max-width: 540px;
+      margin-bottom: 28px;
     }
 
     .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; }
 
     .btn-primary {
-      background: linear-gradient(135deg, var(--coral), #EC4899);
-      color: #fff;
+      background: var(--accent-lime);
+      color: #09090B;
       border: none;
       padding: 13px 24px;
       border-radius: 12px;
       font-weight: 700;
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       cursor: pointer;
       text-decoration: none;
-      box-shadow: 0 10px 26px rgba(255, 94, 91, 0.34);
       transition: transform 0.2s, box-shadow 0.2s;
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(255, 94, 91, 0.48); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(217, 249, 157, 0.3); }
 
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(255, 255, 255, 0.05);
       color: var(--text-primary);
       border: 1px solid var(--border);
       padding: 13px 20px;
       border-radius: 12px;
       font-weight: 600;
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       cursor: pointer;
       text-decoration: none;
       transition: all 0.2s;
     }
-    .btn-secondary:hover { border-color: var(--cyan); background: rgba(34, 211, 238, 0.12); }
+    .btn-secondary:hover { border-color: var(--accent-cobalt); background: rgba(56, 189, 248, 0.1); }
 
-    /* Visual Gallery Wall */
-    .gallery-wall {
+    /* Showcase Grid in Hero */
+    .agency-showcase {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 16px;
     }
 
-    .framed-art {
-      background: #141229;
-      border: 1px solid rgba(255, 255, 255, 0.18);
+    .showcase-tile {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 12px;
-      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.5);
-      transition: transform 0.3s;
+      padding: 16px;
+      transition: transform 0.3s, border-color 0.3s;
     }
-    .framed-art:hover { transform: translateY(-6px) scale(1.01); }
-    .framed-art svg { width: 100%; height: 210px; border-radius: 13px; display: block; }
-    .art-meta {
+    .showcase-tile:hover { transform: translateY(-5px); border-color: rgba(217, 249, 157, 0.45); }
+    .showcase-tile svg { width: 100%; height: 195px; border-radius: 12px; display: block; }
+    .tile-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 10px 4px 2px;
-      font-size: 0.82rem;
+      padding-top: 10px;
+      font-size: 0.83rem;
     }
-    .art-meta strong { font-family: 'Playfair Display', serif; font-size: 0.98rem; }
-    .art-meta span { color: var(--cyan); font-weight: 700; }
+    .tile-meta strong { font-weight: 700; }
+    .tile-meta span { color: var(--accent-lime); font-weight: 700; }
 
     section {
-      max-width: 1220px;
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 48px 24px;
+      padding: 50px 24px;
     }
 
     .section-head {
@@ -266,17 +276,52 @@
       gap: 14px;
       margin-bottom: 28px;
     }
-    .section-head h2 { font-family: 'Playfair Display', serif; font-size: 2.05rem; }
-    .section-head p { color: var(--text-secondary); max-width: 540px; font-size: 0.94rem; }
+    .section-head h2 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.35rem;
+      font-weight: 400;
+    }
+    .section-head p { color: var(--text-secondary); max-width: 560px; font-size: 0.94rem; }
 
-    /* Editions Grid */
-    .editions-grid {
+    /* Scope Quiz / Recommender Bar */
+    .recommender-bar {
+      background: linear-gradient(135deg, #12121A, #191926);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 20px;
+      padding: 22px 26px;
+      margin-bottom: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .goal-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .goal-btn {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .goal-btn.active, .goal-btn:hover {
+      background: var(--accent-cobalt);
+      color: #082F49;
+      border-color: var(--accent-cobalt);
+    }
+
+    /* Service Packages Grid */
+    .packages-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 24px;
     }
 
-    .edition-card {
+    .pkg-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 22px;
@@ -285,70 +330,79 @@
       flex-direction: column;
       transition: transform 0.25s, border-color 0.25s;
     }
-    .edition-card:hover {
+    .pkg-card.highlighted {
+      border-color: var(--accent-lime);
+      box-shadow: 0 0 32px rgba(217, 249, 157, 0.16);
+    }
+    .pkg-card:hover {
       transform: translateY(-5px);
-      border-color: rgba(255, 255, 255, 0.3);
       background: var(--bg-elevated);
     }
 
-    .artwork-stage { position: relative; padding: 14px 14px 0; }
-    .artwork-stage svg {
-      width: 100%;
-      height: 230px;
-      border-radius: 14px;
-      display: block;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
-    }
-    .edition-pill {
+    .pkg-visual { position: relative; padding: 14px 14px 0; }
+    .pkg-visual svg { width: 100%; height: 215px; border-radius: 14px; display: block; }
+    .pkg-tag {
       position: absolute;
       top: 26px;
       left: 26px;
-      background: rgba(9, 8, 20, 0.78);
+      background: rgba(7, 7, 9, 0.82);
       backdrop-filter: blur(8px);
-      border: 1px solid rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.16);
       padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
+      color: var(--accent-lime);
     }
 
-    .card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex-grow: 1; }
-    .card-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
-    .card-top h3 { font-size: 1.22rem; font-weight: 700; }
-    .price { font-size: 1.28rem; font-weight: 700; color: var(--cyan); }
-    .card-desc { color: var(--text-secondary); font-size: 0.89rem; margin-bottom: 16px; }
+    .pkg-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex-grow: 1; }
+    .pkg-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+    .pkg-top h3 { font-size: 1.2rem; font-weight: 700; }
+    .price { font-size: 1.3rem; font-weight: 700; color: var(--accent-lime); }
+    .pkg-desc { color: var(--text-secondary); font-size: 0.88rem; margin-bottom: 14px; }
 
-    .size-select {
+    .deliverable-list {
+      list-style: none;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .deliverable-list li::before { content: "✓ "; color: var(--accent-lime); font-weight: 700; }
+
+    .tier-select {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--border);
       color: var(--text-primary);
       padding: 9px 12px;
       border-radius: 10px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       width: 100%;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
-    .size-select option { background: #131126; color: #fff; }
+    .tier-select option { background: #101015; color: #fff; }
 
     .add-btn {
       margin-top: auto;
       width: 100%;
       padding: 12px;
       border-radius: 12px;
-      border: none;
+      border: 1px solid rgba(217, 249, 157, 0.45);
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.91rem;
       cursor: pointer;
-      color: #fff;
-      background: linear-gradient(135deg, var(--violet), #6366F1);
+      color: #09090B;
+      background: var(--accent-lime);
       transition: opacity 0.2s, transform 0.15s;
     }
     .add-btn:hover { opacity: 0.92; transform: scale(0.99); }
 
-    /* Member Account Banner */
+    /* NOIR Club Account Gating */
     .account-card {
-      background: linear-gradient(135deg, rgba(139, 92, 246, 0.16), rgba(34, 211, 238, 0.1));
-      border: 1px solid rgba(139, 92, 246, 0.42);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(167, 139, 250, 0.12));
+      border: 1px solid rgba(56, 189, 248, 0.35);
       border-radius: 22px;
       padding: 26px 28px;
       display: grid;
@@ -373,20 +427,20 @@
       font-size: 0.9rem;
     }
 
-    /* Checkout Workspace */
+    /* Checkout & HubSpot CRM Sync Workspace */
     .checkout-wrapper {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 28px;
       background: var(--bg-card);
-      border: 1px solid rgba(139, 92, 246, 0.36);
+      border: 1px solid var(--border);
       border-radius: 24px;
       padding: 30px;
-      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55);
     }
 
-    .panel-title { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 6px; }
-    .panel-sub { color: var(--text-secondary); font-size: 0.87rem; margin-bottom: 18px; }
+    .panel-title { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; margin-bottom: 4px; }
+    .panel-sub { color: var(--text-secondary); font-size: 0.86rem; margin-bottom: 18px; }
 
     .cart-items { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
     .cart-item {
@@ -399,8 +453,8 @@
       border-radius: 12px;
       gap: 10px;
     }
-    .cart-item-info h5 { font-size: 0.94rem; }
-    .cart-item-info span { font-size: 0.8rem; color: var(--text-secondary); }
+    .cart-item-info h5 { font-size: 0.93rem; }
+    .cart-item-info span { font-size: 0.79rem; color: var(--text-secondary); }
 
     .qty-controls { display: flex; align-items: center; gap: 6px; }
     .qty-btn {
@@ -414,7 +468,7 @@
       cursor: pointer;
     }
     .remove-btn {
-      background: rgba(255, 94, 91, 0.16);
+      background: rgba(255, 77, 77, 0.16);
       color: #FCA5A5;
       border: none;
       padding: 5px 10px;
@@ -427,12 +481,12 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: rgba(34, 211, 238, 0.08);
-      border: 1px dashed rgba(34, 211, 238, 0.42);
+      background: rgba(217, 249, 157, 0.08);
+      border: 1px dashed rgba(217, 249, 157, 0.42);
       padding: 11px 14px;
       border-radius: 12px;
       margin-bottom: 14px;
-      font-size: 0.87rem;
+      font-size: 0.86rem;
       cursor: pointer;
     }
 
@@ -449,30 +503,29 @@
     .promo-row { display: flex; gap: 8px; margin-bottom: 8px; }
     .input-field {
       width: 100%;
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(255, 255, 255, 0.05);
       border: 1px solid var(--border);
       color: var(--text-primary);
       padding: 10px 13px;
       border-radius: 10px;
-      font-size: 0.89rem;
+      font-size: 0.88rem;
       font-family: inherit;
     }
-    .input-field:focus { outline: none; border-color: var(--cyan); }
+    .input-field:focus { outline: none; border-color: var(--accent-lime); }
     .input-field:disabled { opacity: 0.5; cursor: not-allowed; }
 
     .apply-btn {
-      background: var(--cyan);
+      background: var(--accent-cobalt);
       color: #082F49;
       border: none;
       padding: 0 18px;
       border-radius: 10px;
       font-weight: 700;
       cursor: pointer;
-      white-space: nowrap;
     }
     .apply-btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
-    .promo-msg { font-size: 0.82rem; margin-bottom: 14px; min-height: 20px; }
+    .promo-msg { font-size: 0.81rem; margin-bottom: 14px; min-height: 20px; }
 
     .summary-lines {
       border-top: 1px solid var(--border);
@@ -497,21 +550,22 @@
     .field-label { display: block; font-size: 0.76rem; color: var(--text-secondary); margin-bottom: 4px; font-weight: 600; }
 
     .sim-banner {
-      background: rgba(245, 158, 11, 0.14);
-      border: 1px solid rgba(245, 158, 11, 0.45);
-      color: #FDE68A;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #BAE6FD;
       padding: 9px 12px;
       border-radius: 10px;
       font-size: 0.79rem;
       margin-bottom: 13px;
     }
 
-    /* Customer-Facing Order Status Tracker (Public) */
+    /* LIVE CREATIVE SPRINT & CAMPAIGN TRACKER */
     .tracker-section {
-      background: linear-gradient(145deg, #15122B, #1D183B);
-      border: 1px solid rgba(34, 211, 238, 0.35);
+      background: linear-gradient(145deg, #101018, #161622);
+      border: 1px solid rgba(217, 249, 157, 0.35);
       border-radius: 24px;
       padding: 30px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
     }
 
     .tracker-header {
@@ -524,10 +578,13 @@
     }
 
     .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       background: rgba(16, 185, 129, 0.16);
       border: 1px solid rgba(16, 185, 129, 0.5);
       color: #6EE7B7;
-      padding: 6px 14px;
+      padding: 7px 15px;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 700;
@@ -537,22 +594,23 @@
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 14px;
+      margin-bottom: 24px;
     }
 
     .step-node {
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 16px;
-      transition: all 0.25s;
+      transition: all 0.3s;
     }
     .step-node.active {
-      background: rgba(139, 92, 246, 0.18);
-      border-color: var(--violet);
-      box-shadow: 0 0 22px rgba(139, 92, 246, 0.25);
+      background: rgba(217, 249, 157, 0.12);
+      border-color: var(--accent-lime);
+      box-shadow: 0 0 24px rgba(217, 249, 157, 0.15);
     }
     .step-node.done {
-      background: rgba(16, 185, 129, 0.12);
+      background: rgba(16, 185, 129, 0.1);
       border-color: rgba(16, 185, 129, 0.45);
     }
 
@@ -561,33 +619,95 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: var(--cyan);
+      color: var(--accent-lime);
       margin-bottom: 5px;
     }
     .step-node h4 { font-size: 0.98rem; margin-bottom: 4px; }
     .step-node p { font-size: 0.8rem; color: var(--text-secondary); }
 
-    /* FAQs Section */
+    /* Live Sprint Telemetry & HubSpot Sync Status */
+    .telemetry-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+      background: rgba(7, 7, 9, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .sprint-board {
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: #0B0B10;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent-cobalt), var(--accent-lime));
+      width: 25%;
+      transition: width 0.4s ease;
+    }
+
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .metric-mini {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .metric-mini span { font-size: 0.72rem; color: var(--text-secondary); display: block; }
+    .metric-mini strong { font-size: 0.95rem; color: var(--accent-lime); }
+
+    .live-log {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .log-entry {
+      background: rgba(255, 255, 255, 0.04);
+      border-left: 3px solid var(--accent-lime);
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 0.81rem;
+    }
+    .log-time { color: var(--accent-lime); font-weight: 700; font-size: 0.74rem; }
+
+    /* FAQs */
     .faq-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 16px;
     }
-
     details.faq-item {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 18px 20px;
-      transition: border-color 0.2s, background 0.2s;
     }
     details.faq-item[open] {
-      border-color: rgba(34, 211, 238, 0.45);
+      border-color: rgba(217, 249, 157, 0.4);
       background: var(--bg-elevated);
     }
     details.faq-item summary {
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       cursor: pointer;
       list-style: none;
       display: flex;
@@ -596,28 +716,23 @@
       gap: 12px;
     }
     details.faq-item summary::-webkit-details-marker { display: none; }
-    details.faq-item summary::after {
-      content: '+';
-      font-size: 1.25rem;
-      color: var(--cyan);
-      font-weight: 700;
-    }
+    details.faq-item summary::after { content: '+'; font-size: 1.25rem; color: var(--accent-lime); }
     details.faq-item[open] summary::after { content: '−'; }
     details.faq-item p {
       margin-top: 12px;
       color: var(--text-secondary);
-      font-size: 0.89rem;
+      font-size: 0.88rem;
       border-top: 1px solid var(--border);
       padding-top: 10px;
     }
 
-    /* Private Manager-Only CRM Drawer / Modal */
+    /* PRIVATE AGENCY DIRECTOR CRM PORTAL MODAL */
     .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 150;
-      background: rgba(5, 4, 14, 0.86);
+      background: rgba(5, 5, 8, 0.9);
       backdrop-filter: blur(10px);
       align-items: center;
       justify-content: center;
@@ -626,14 +741,14 @@
     }
     .modal-backdrop.open { display: flex; }
 
-    .manager-modal {
+    .director-modal {
       width: 100%;
-      max-width: 960px;
-      background: #131126;
-      border: 1px solid rgba(245, 158, 11, 0.45);
+      max-width: 1020px;
+      background: #101015;
+      border: 1px solid rgba(217, 249, 157, 0.45);
       border-radius: 24px;
       padding: 28px;
-      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.75);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.85);
       max-height: 90vh;
       overflow-y: auto;
     }
@@ -660,14 +775,14 @@
 
     .crm-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
       gap: 14px;
     }
 
     .crm-card {
       background: var(--bg-elevated);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--coral);
+      border-left: 4px solid var(--accent-lime);
       border-radius: 14px;
       padding: 15px;
       font-size: 0.85rem;
@@ -679,8 +794,8 @@
       font-weight: 700;
     }
     .stage-badge {
-      background: rgba(34, 211, 238, 0.16);
-      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent-cobalt);
       padding: 2px 8px;
       border-radius: 6px;
       font-size: 0.74rem;
@@ -688,16 +803,30 @@
 
     .advance-btn {
       margin-top: 10px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid var(--border);
-      color: var(--text-primary);
-      padding: 6px 10px;
+      background: rgba(217, 249, 157, 0.16);
+      border: 1px solid rgba(217, 249, 157, 0.45);
+      color: var(--accent-lime);
+      padding: 7px 12px;
       border-radius: 8px;
-      font-size: 0.76rem;
-      font-weight: 600;
+      font-size: 0.78rem;
+      font-weight: 700;
       cursor: pointer;
     }
-    .advance-btn:hover { border-color: var(--emerald); color: #6EE7B7; }
+    .advance-btn:hover { background: rgba(217, 249, 157, 0.28); }
+
+    .hubspot-box {
+      background: rgba(255, 122, 89, 0.1);
+      border: 1px solid rgba(255, 122, 89, 0.35);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.83rem;
+    }
 
     footer {
       border-top: 1px solid var(--border);
@@ -707,7 +836,6 @@
       font-size: 0.83rem;
       margin-top: 30px;
     }
-
     .staff-trigger {
       background: none;
       border: none;
@@ -717,10 +845,9 @@
       font-size: 0.8rem;
       margin-left: 8px;
     }
-    .staff-trigger:hover { color: #FDE68A; }
 
     @media (max-width: 900px) {
-      .hero, .checkout-wrapper, .account-card, .faq-grid { grid-template-columns: 1fr; }
+      .hero, .checkout-wrapper, .account-card, .faq-grid, .telemetry-grid { grid-template-columns: 1fr; }
       .stepper { grid-template-columns: 1fr 1fr; }
       nav ul { display: none; }
     }
@@ -728,24 +855,24 @@
 </head>
 <body>
 
-  <div id="toast" class="toast">Added to Archive Bag!</div>
+  <div id="toast" class="toast">Package added to Project Scope!</div>
 
   <header>
     <div class="nav-container">
-      <a href="#" class="logo"><span class="logo-orb"></span> KINETIC ARCHIVE</a>
+      <a href="#" class="logo"><span class="logo-mark"></span> NOIR STUDIO</a>
       <nav>
         <ul>
-          <li><a href="#editions">Gallery Editions</a></li>
-          <li><a href="#membership">Collector Club</a></li>
-          <li><a href="#checkout">Bag &amp; Checkout</a></li>
-          <li><a href="#tracker">Order Status</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#membership">Noir Club</a></li>
+          <li><a href="#checkout">Scope &amp; Brief</a></li>
+          <li><a href="#tracker">Live Sprint</a></li>
           <li><a href="#faq">FAQs</a></li>
         </ul>
       </nav>
       <div class="nav-actions">
         <a href="#membership" class="nav-pill member-pill" id="navMemberStatus">Guest (Sign In for Promo)</a>
-        <a href="#checkout" class="nav-pill">Bag <span class="bag-count" id="bagCount">1</span></a>
-        <button type="button" class="nav-pill manager-pill" id="openManagerModalBtn">🔒 Studio Manager</button>
+        <a href="#checkout" class="nav-pill">Scope <span class="bag-count" id="bagCount">1</span></a>
+        <button type="button" class="nav-pill director-pill" id="openDirectorModalBtn">🔒 Agency Director</button>
       </div>
     </div>
   </header>
@@ -753,199 +880,187 @@
   <main>
     <section class="hero">
       <div>
-        <div class="pill-badge">Limited Visual Editions · Collector Studio</div>
-        <h1>Collectible Prints <span class="gradient-text">With Cinema Soul</span></h1>
-        <p>Explore limited-run archival art editions, join the Collector Club to unlock member promo codes (<strong>ARCHIVE15</strong> / <strong>STUDENT20</strong>), and track your personal order status from proof approval to dispatch.</p>
+        <div class="pill-badge">Digital Creative Agency · Branding, Design &amp; Growth</div>
+        <h1>We Craft <span class="hero-italic">Cult Brands</span> &amp; Digital Momentum.</h1>
+        <p>NOIR STUDIO partners with founders, creators, and modern brands to build unmistakable visual identities, high-converting social content systems, and full-funnel digital marketing campaigns.</p>
         <div class="hero-btns">
-          <a href="#editions" class="btn-primary">Browse Art Editions</a>
-          <a href="#membership" class="btn-secondary">Create Collector Account</a>
+          <a href="#services" class="btn-primary">Explore Agency Packages</a>
+          <a href="#tracker" class="btn-secondary">Live Client Sprint Tracker</a>
         </div>
       </div>
 
-      <div class="gallery-wall">
-        <div class="framed-art">
-          <svg viewBox="0 0 300 240" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#1E1B4B"/>
-                <stop offset="50%" stop-color="#7C3AED"/>
-                <stop offset="100%" stop-color="#F43F5E"/>
-              </linearGradient>
-              <radialGradient id="sun1" cx="50%" cy="42%" r="36%">
-                <stop offset="0%" stop-color="#FDE047"/>
-                <stop offset="60%" stop-color="#FB7185" stop-opacity="0.7"/>
-                <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <rect width="300" height="240" fill="url(#g1)"/>
-            <circle cx="150" cy="96" r="78" fill="url(#sun1)"/>
-            <path d="M0 165 Q 80 130 155 162 T 300 150 L 300 240 L 0 240 Z" fill="#0F0A24" opacity="0.88"/>
-            <path d="M0 188 Q 110 165 210 190 T 300 180 L 300 240 L 0 240 Z" fill="#070514"/>
-            <circle cx="225" cy="48" r="14" fill="#FAF8F2" opacity="0.9"/>
+      <div class="agency-showcase">
+        <div class="showcase-tile">
+          <svg viewBox="0 0 300 210" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="210" fill="#12121A"/>
+            <circle cx="95" cy="105" r="56" fill="#D9F99D" opacity="0.9"/>
+            <circle cx="175" cy="105" r="56" fill="none" stroke="#F7F6F2" stroke-width="2.5"/>
+            <text x="58" y="185" fill="#A1A1B5" font-size="11" font-weight="700" letter-spacing="2">BRAND IDENTITY 01</text>
           </svg>
-          <div class="art-meta"><strong>Nocturne Horizon</strong><span>$120</span></div>
+          <div class="tile-meta"><strong>Visual Identity System</strong><span>Branding</span></div>
         </div>
 
-        <div class="framed-art" style="transform: translateY(16px);">
-          <svg viewBox="0 0 300 240" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0">
-                <stop offset="0%" stop-color="#082F49"/>
-                <stop offset="52%" stop-color="#0284C7"/>
-                <stop offset="100%" stop-color="#F59E0B"/>
-              </linearGradient>
-            </defs>
-            <rect width="300" height="240" fill="url(#g2)"/>
-            <rect x="34" y="30" width="95" height="145" rx="10" fill="#FAF8F2" opacity="0.16" stroke="#FAF8F2" stroke-opacity="0.5"/>
-            <rect x="155" y="55" width="110" height="150" rx="10" fill="#0F172A" opacity="0.55" stroke="#22D3EE" stroke-opacity="0.7"/>
-            <circle cx="195" cy="110" r="34" fill="#FF5E5B"/>
-            <polygon points="65,155 105,85 145,155" fill="#FDE047" opacity="0.85"/>
+        <div class="showcase-tile" style="transform: translateY(16px);">
+          <svg viewBox="0 0 300 210" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="210" fill="#0F172A"/>
+            <rect x="28" y="34" width="110" height="120" rx="12" fill="#38BDF8" opacity="0.22" stroke="#38BDF8"/>
+            <rect x="162" y="34" width="110" height="120" rx="12" fill="#FF4D4D" opacity="0.25" stroke="#FF4D4D"/>
+            <path d="M45 125 L82 85 L108 105 L125 65" fill="none" stroke="#D9F99D" stroke-width="3.5" stroke-linecap="round"/>
+            <text x="58" y="185" fill="#A1A1B5" font-size="11" font-weight="700" letter-spacing="2">GROWTH &amp; CONTENT</text>
           </svg>
-          <div class="art-meta"><strong>Cinema Triptych</strong><span>$190</span></div>
+          <div class="tile-meta"><strong>Digital Growth Sprint</strong><span>Marketing</span></div>
         </div>
       </div>
     </section>
 
-    <!-- Featured Editions -->
-    <section id="editions">
+    <!-- Agency Services & Scope Recommender -->
+    <section id="services">
       <div class="section-head">
         <div>
-          <h2>Featured Visual Editions</h2>
-          <p>Select your preferred archival format and add any edition to your bag.</p>
+          <h2>Creative &amp; Growth Packages</h2>
+          <p>Select a turnkey agency sprint below or filter by your primary brand objective.</p>
         </div>
       </div>
 
-      <div class="editions-grid">
-        <article class="edition-card">
-          <div class="artwork-stage">
-            <span class="edition-pill">Edition of 50 · Archival Matte</span>
-            <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="cardArt1" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#2E1065"/>
-                  <stop offset="55%" stop-color="#8B5CF6"/>
-                  <stop offset="100%" stop-color="#EC4899"/>
-                </linearGradient>
-              </defs>
-              <rect width="360" height="240" fill="url(#cardArt1)"/>
-              <circle cx="180" cy="115" r="66" fill="#FDE047" opacity="0.85"/>
-              <path d="M0 160 C 90 120, 220 200, 360 145 L 360 240 L 0 240 Z" fill="#110C29"/>
-              <circle cx="275" cy="54" r="18" fill="#22D3EE" opacity="0.8"/>
+      <div class="recommender-bar">
+        <div>
+          <strong style="font-size:0.95rem;">Need help choosing a sprint? Select your primary objective:</strong>
+          <p style="font-size:0.81rem;color:var(--text-secondary);" id="goalHint">Showing all core NOIR STUDIO disciplines.</p>
+        </div>
+        <div class="goal-pills">
+          <button type="button" class="goal-btn active" onclick="filterGoal('all', this)">All Services</button>
+          <button type="button" class="goal-btn" onclick="filterGoal('branding', this)">Launch New Brand</button>
+          <button type="button" class="goal-btn" onclick="filterGoal('design', this)">Creator / Social Kit</button>
+          <button type="button" class="goal-btn" onclick="filterGoal('marketing', this)">Scale Paid Traffic</button>
+        </div>
+      </div>
+
+      <div class="packages-grid">
+        <!-- Service 1: Branding -->
+        <article class="pkg-card" id="card-branding">
+          <div class="pkg-visual">
+            <span class="pkg-tag">01 · BRANDING</span>
+            <svg viewBox="0 0 360 215" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="215" fill="#14141F"/>
+              <circle cx="145" cy="108" r="58" fill="#D9F99D"/>
+              <rect x="175" y="52" width="112" height="112" rx="18" fill="none" stroke="#F7F6F2" stroke-width="2.5"/>
+              <text x="28" y="194" fill="#A1A1B5" font-size="11" font-weight="700" letter-spacing="2">LOGO · TYPOGRAPHY · GUIDELINES</text>
             </svg>
           </div>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>Nocturne Series</h3>
-              <span class="price">$120</span>
+          <div class="pkg-body">
+            <div class="pkg-top">
+              <h3>Brand Identity Suite</h3>
+              <span class="price">$480</span>
             </div>
-            <p class="card-desc">310gsm museum matte art print with deep twilight pigments and numbered certificate.</p>
-            <select class="size-select" id="opt-nocturne">
-              <option value="A2 Archival Print">Format: A2 Archival Print</option>
-              <option value="A3 Archival Print">Format: A3 Archival Print</option>
-              <option value="Digital + A2 Print Bundle">Format: Digital + A2 Print Bundle</option>
+            <p class="pkg-desc">Complete visual architecture designed to position your startup or creator brand with editorial authority.</p>
+            <ul class="deliverable-list">
+              <li>Primary Logo, Monogram &amp; Responsive Marks</li>
+              <li>Color Palette, Font Pairing &amp; Art Direction</li>
+              <li>24-Page Digital Brand Book (Figma + PDF)</li>
+            </ul>
+            <select class="tier-select" id="opt-branding">
+              <option value="Core Identity Sprint (7 Days)">Tier: Core Identity Sprint (7 Days)</option>
+              <option value="Full Rebrand + Packaging Kit">Tier: Full Rebrand + Packaging Kit</option>
             </select>
-            <button type="button" class="add-btn" id="btn-add-nocturne">Add to Archive Bag</button>
+            <button type="button" class="add-btn" id="btn-add-branding">Add to Project Scope</button>
           </div>
         </article>
 
-        <article class="edition-card">
-          <div class="artwork-stage">
-            <span class="edition-pill">Most Popular · 3-Piece Set</span>
-            <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="cardArt2" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#7C2D12"/>
-                  <stop offset="50%" stop-color="#EA580C"/>
-                  <stop offset="100%" stop-color="#FACC15"/>
-                </linearGradient>
-              </defs>
-              <rect width="360" height="240" fill="url(#cardArt2)"/>
-              <rect x="28" y="34" width="88" height="172" rx="8" fill="#18181B" opacity="0.72"/>
-              <rect x="136" y="34" width="88" height="172" rx="8" fill="#FAF8F2" opacity="0.22" stroke="#fff"/>
-              <rect x="244" y="34" width="88" height="172" rx="8" fill="#18181B" opacity="0.72"/>
-              <circle cx="180" cy="120" r="32" fill="#FF5E5B"/>
-              <circle cx="72" cy="95" r="20" fill="#FDE047"/>
-              <polygon points="262,165 288,95 314,165" fill="#22D3EE"/>
+        <!-- Service 2: Graphic Design & Content -->
+        <article class="pkg-card" id="card-design">
+          <div class="pkg-visual">
+            <span class="pkg-tag">02 · GRAPHIC DESIGN</span>
+            <svg viewBox="0 0 360 215" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="215" fill="#111827"/>
+              <rect x="34" y="34" width="84" height="130" rx="10" fill="#38BDF8" opacity="0.28" stroke="#38BDF8"/>
+              <rect x="138" y="34" width="84" height="130" rx="10" fill="#A78BFA" opacity="0.28" stroke="#A78BFA"/>
+              <rect x="242" y="34" width="84" height="130" rx="10" fill="#D9F99D" opacity="0.24" stroke="#D9F99D"/>
+              <text x="28" y="194" fill="#A1A1B5" font-size="11" font-weight="700" letter-spacing="2">SOCIAL TEMPLATES · MOTION · DECKS</text>
             </svg>
           </div>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>Cinema Frames Set</h3>
-              <span class="price">$190</span>
+          <div class="pkg-body">
+            <div class="pkg-top">
+              <h3>Social &amp; Creator Design Kit</h3>
+              <span class="price">$290</span>
             </div>
-            <p class="card-desc">Triptych visual storytelling prints on textured cotton rag paper, 7-day insured dispatch.</p>
-            <select class="size-select" id="opt-cinema">
-              <option value="3x A3 Cotton Rag Set">Format: 3x A3 Cotton Rag Set</option>
-              <option value="3x A2 Gallery Set">Format: 3x A2 Gallery Set</option>
+            <p class="pkg-desc">Modular visual templates and motion assets engineered for Instagram, TikTok, and brand pitch decks.</p>
+            <ul class="deliverable-list">
+              <li>18 Editable Carousel, Story &amp; Reels Covers</li>
+              <li>Custom Investor / Brand Sponsorship Media Kit</li>
+              <li>Editable Figma &amp; Canva Source Libraries</li>
+            </ul>
+            <select class="tier-select" id="opt-design">
+              <option value="Creator Content Pack (18 Assets)">Tier: Creator Content Pack (18 Assets)</option>
+              <option value="Agency Monthly Design Retainer">Tier: Agency Monthly Design Retainer</option>
             </select>
-            <button type="button" class="add-btn" id="btn-add-cinema">Add to Archive Bag</button>
+            <button type="button" class="add-btn" id="btn-add-design">Add to Project Scope</button>
           </div>
         </article>
 
-        <article class="edition-card">
-          <div class="artwork-stage">
-            <span class="edition-pill">Custom Studio · Proof Included</span>
-            <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="cardArt3" x1="0" y1="1" x2="1" y2="0">
-                  <stop offset="0%" stop-color="#042F2E"/>
-                  <stop offset="50%" stop-color="#0891B2"/>
-                  <stop offset="100%" stop-color="#34D399"/>
-                </linearGradient>
-              </defs>
-              <rect width="360" height="240" fill="url(#cardArt3)"/>
-              <circle cx="130" cy="120" r="64" fill="none" stroke="#FAF8F2" stroke-width="3" opacity="0.75"/>
-              <circle cx="215" cy="120" r="64" fill="#F43F5E" opacity="0.75"/>
-              <rect x="148" y="88" width="64" height="64" rx="12" fill="#FDE047" opacity="0.9"/>
+        <!-- Service 3: Digital Marketing -->
+        <article class="pkg-card" id="card-marketing">
+          <div class="pkg-visual">
+            <span class="pkg-tag">03 · DIGITAL MARKETING</span>
+            <svg viewBox="0 0 360 215" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="215" fill="#18121E"/>
+              <path d="M36 155 L110 118 L175 132 L245 72 L320 46" fill="none" stroke="#FF4D4D" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="245" cy="72" r="7" fill="#D9F99D"/>
+              <circle cx="320" cy="46" r="8" fill="#38BDF8"/>
+              <text x="28" y="194" fill="#A1A1B5" font-size="11" font-weight="700" letter-spacing="2">PAID SOCIAL · FUNNELS · ANALYTICS</text>
             </svg>
           </div>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>Bespoke Commission</h3>
-              <span class="price">$340</span>
+          <div class="pkg-body">
+            <div class="pkg-top">
+              <h3>Full-Funnel Growth Campaign</h3>
+              <span class="price">$650</span>
             </div>
-            <p class="card-desc">Custom concept artwork created from your brief with interactive digital proof approval.</p>
-            <select class="size-select" id="opt-bespoke">
-              <option value="Custom Artwork + A2 Print">Scope: Custom Artwork + A2 Print</option>
-              <option value="Album / Editorial Cover Suite">Scope: Album / Editorial Cover Suite</option>
+            <p class="pkg-desc">Performance-driven digital marketing sprint combining ad creatives, audience targeting, and conversion tracking.</p>
+            <ul class="deliverable-list">
+              <li>Meta &amp; TikTok Paid Ad Creative Testing (6 Variants)</li>
+              <li>High-Converting Landing Page Wireframe &amp; Copy</li>
+              <li>CRM Lead Capture &amp; KPI Attribution Dashboard</li>
+            </ul>
+            <select class="tier-select" id="opt-marketing">
+              <option value="14-Day Launch Campaign Sprint">Tier: 14-Day Launch Campaign Sprint</option>
+              <option value="30-Day Omnichannel Growth Funnel">Tier: 30-Day Omnichannel Growth Funnel</option>
             </select>
-            <button type="button" class="add-btn" id="btn-add-bespoke">Add to Archive Bag</button>
+            <button type="button" class="add-btn" id="btn-add-marketing">Add to Project Scope</button>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Collector Club Membership -->
+    <!-- NOIR CLUB Membership -->
     <section id="membership">
       <div class="account-card">
         <div>
-          <div class="pill-badge" style="margin-bottom:10px;">Member Perks &amp; Promo Access</div>
-          <h2 style="font-family:'Playfair Display',serif;font-size:1.75rem;margin-bottom:8px;">Collector Club Account</h2>
-          <p style="color:var(--text-secondary);font-size:0.92rem;">Promo codes (<strong>ARCHIVE15</strong> &amp; <strong>STUDENT20</strong>) are reserved for registered members. Create a free Collector Club account to unlock member discounts immediately.</p>
+          <div class="pill-badge" style="margin-bottom:10px;border-color:rgba(56,189,248,0.45);color:#BAE6FD;">Client Portal &amp; Retainer Perks</div>
+          <h2 style="font-family:'Instrument Serif',serif;font-size:2.1rem;font-weight:400;margin-bottom:8px;">NOIR Club Client Access</h2>
+          <p style="color:var(--text-secondary);font-size:0.92rem;">Agency promo codes (<strong>NOIR15</strong> &amp; <strong>LAUNCH20</strong>) are reserved for registered client profiles. Create a fictional client account to unlock partner pricing immediately.</p>
         </div>
 
         <div>
           <form id="registerForm" class="account-form">
             <div>
-              <label class="field-label">Fictional Full Name</label>
-              <input type="text" id="regName" class="input-field" value="Deniz Kaya" required />
+              <label class="field-label">Fictional Brand / Client Name</label>
+              <input type="text" id="regName" class="input-field" value="Selin Kaya — Atelier Lune" required />
             </div>
             <div>
-              <label class="field-label">Fictional Email</label>
-              <input type="email" id="regEmail" class="input-field" value="deniz.kaya@example.com" required />
+              <label class="field-label">Fictional Work Email</label>
+              <input type="email" id="regEmail" class="input-field" value="selin@atelierlune.example.com" required />
             </div>
             <div style="grid-column: span 2;">
-              <label class="field-label">Demo Password</label>
-              <input type="password" id="regPass" class="input-field" value="Collector2026" required />
+              <label class="field-label">Demo Client Passcode</label>
+              <input type="password" id="regPass" class="input-field" value="NoirClient2026" required />
             </div>
-            <button type="submit" class="btn-primary" style="grid-column: span 2; width:100%;">Create Collector Account &amp; Unlock Coupons</button>
+            <button type="submit" class="btn-primary" style="grid-column: span 2; width:100%;">Create Client Account &amp; Unlock Promo Codes</button>
           </form>
 
           <div id="memberActiveBox" class="member-active-box">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
               <div>
-                <strong id="memberWelcome">Signed in as Deniz Kaya</strong><br>
-                <span style="font-size:0.82rem;">Collector Club Active · Promo codes <strong>ARCHIVE15</strong> &amp; <strong>STUDENT20</strong> unlocked!</span>
+                <strong id="memberWelcome">Signed in as Selin Kaya</strong><br>
+                <span style="font-size:0.82rem;">NOIR Club Active · Promo codes <strong>NOIR15</strong> (15% off) &amp; <strong>LAUNCH20</strong> (20% off) unlocked!</span>
               </div>
               <button type="button" id="logoutBtn" class="remove-btn">Sign Out</button>
             </div>
@@ -954,69 +1069,69 @@
       </div>
     </section>
 
-    <!-- Bag & Checkout -->
+    <!-- Project Scope & Brief Checkout -->
     <section id="checkout">
       <div class="section-head">
         <div>
-          <h2>Archive Bag &amp; Express Checkout</h2>
-          <p>Review your editions, unlock member promo codes above, and place your simulated order.</p>
+          <h2>Project Scope &amp; Brief Submission</h2>
+          <p>Review selected agency deliverables, apply member promo codes, and submit your fictional project brief to the CRM pipeline.</p>
         </div>
       </div>
 
       <div class="checkout-wrapper">
         <div>
-          <h3 class="panel-title">Your Archive Bag</h3>
-          <p class="panel-sub">Adjust quantities, add optional oak framing, and apply member promo codes.</p>
+          <h3 class="panel-title">Selected Agency Scope</h3>
+          <p class="panel-sub">Customize sprint quantities, add rush priority delivery, and apply client codes.</p>
 
           <div class="cart-items" id="cartItems"></div>
 
           <label class="addon-box">
-            <span>Add Museum Oak Frame (+$45.00)</span>
-            <input type="checkbox" id="frameAddon" />
+            <span>Add 48-Hour Rush Priority Turnaround (+$95.00)</span>
+            <input type="checkbox" id="rushAddon" />
           </label>
 
           <div id="promoLockNotice" class="promo-lock-notice">
-            <strong>Members Only:</strong> Create a Collector Club account above to unlock promo codes (<code>ARCHIVE15</code> / <code>STUDENT20</code>).
+            <strong>Members Only:</strong> Create a NOIR Club client profile above to unlock promo codes (<code>NOIR15</code> / <code>LAUNCH20</code>).
           </div>
 
           <div class="promo-row">
-            <input type="text" id="promoInput" class="input-field" value="ARCHIVE15" placeholder="Enter promo code" disabled />
+            <input type="text" id="promoInput" class="input-field" value="NOIR15" placeholder="Enter partner code" disabled />
             <button type="button" class="apply-btn" id="applyPromoBtn" disabled>Apply</button>
           </div>
-          <div class="promo-msg" id="promoMsg" style="color: #FDE68A;">Sign in to Collector Club to apply coupon codes.</div>
+          <div class="promo-msg" id="promoMsg" style="color: #FDE68A;">Sign in to NOIR Club to activate discount codes.</div>
 
           <div class="summary-lines">
-            <div class="summary-line"><span>Subtotal</span><span id="subtotalVal">$190.00</span></div>
-            <div class="summary-line"><span>Collector Discount</span><span id="discountVal" style="color: #6EE7B7;">-$0.00</span></div>
-            <div class="summary-line"><span>Insured Art Tube Shipping</span><span>FREE</span></div>
-            <div class="summary-total"><span>Estimated Total</span><span id="totalVal">$190.00</span></div>
+            <div class="summary-line"><span>Scope Subtotal</span><span id="subtotalVal">$480.00</span></div>
+            <div class="summary-line"><span>NOIR Club Partner Discount</span><span id="discountVal" style="color: #6EE7B7;">-$0.00</span></div>
+            <div class="summary-line"><span>Dedicated Slack &amp; Figma Workspace</span><span>INCLUDED</span></div>
+            <div class="summary-total"><span>Estimated Retainer / Sprint Total</span><span id="totalVal">$480.00</span></div>
           </div>
         </div>
 
         <div>
-          <h3 class="panel-title">Express Checkout</h3>
-          <p class="panel-sub">Fictional placeholder details only — no real payment or personal data is processed.</p>
+          <h3 class="panel-title">Client Brief &amp; Onboarding</h3>
+          <p class="panel-sub">Fictional placeholder data only — syncs directly to our CRM pipeline.</p>
 
           <div class="sim-banner">
-            <strong>Academic Demo Mode:</strong> Purely fictional placeholder info. No real payment or personal data is collected.
+            <strong>Academic Prototype Notice:</strong> Purely fictional client &amp; billing placeholders are used. No real financial transaction occurs.
           </div>
 
           <form id="checkoutForm">
             <div class="form-grid">
               <div>
-                <label class="field-label">Fictional Collector Name</label>
-                <input type="text" class="input-field" id="clientName" value="Deniz Kaya" required />
+                <label class="field-label">Fictional Client / Brand</label>
+                <input type="text" class="input-field" id="clientName" value="Selin Kaya — Atelier Lune" required />
               </div>
               <div>
-                <label class="field-label">Fictional Email</label>
-                <input type="email" class="input-field" id="clientEmail" value="deniz.kaya@example.com" required />
+                <label class="field-label">Fictional Contact Email</label>
+                <input type="email" class="input-field" id="clientEmail" value="selin@atelierlune.example.com" required />
               </div>
               <div class="full-span">
-                <label class="field-label">Fictional Delivery Address</label>
-                <input type="text" class="input-field" value="142 Gallery Avenue, Apt 4B, Demo District" required />
+                <label class="field-label">Campaign / Brand Brief Summary</label>
+                <input type="text" class="input-field" id="clientBrief" value="Minimalist skincare launch: brand identity + 18 Instagram launch assets" required />
               </div>
               <div class="full-span">
-                <label class="field-label">Simulated Card Number (Placeholder)</label>
+                <label class="field-label">Simulated Corporate Card (Placeholder)</label>
                 <input type="text" class="input-field" value="4000 •••• •••• 0000" readonly />
               </div>
               <div>
@@ -1029,114 +1144,132 @@
               </div>
             </div>
 
-            <button type="submit" class="btn-primary" style="width: 100%;">Complete Simulated Order</button>
+            <button type="submit" class="btn-primary" style="width: 100%;">Submit Brief &amp; Launch Project Sprint</button>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- Customer-Only Personal Order Status Tracker (NO other customers visible here) -->
+    <!-- REAL-TIME CLIENT SPRINT & CAMPAIGN TRACKER -->
     <section id="tracker">
       <div class="section-head">
         <div>
-          <h2>Your Order Status</h2>
-          <p>Real-time status for your current order from confirmation through studio printing and insured dispatch.</p>
+          <h2>Live Creative Sprint &amp; Campaign Telemetry</h2>
+          <p>Synchronized in real time with the Agency Director CRM console across open tabs.</p>
         </div>
       </div>
 
       <div class="tracker-section">
         <div class="tracker-header">
           <div>
-            <h3 style="font-size:1.25rem;" id="activeOrderTitle">Order #KA-4821 — Cinema Frames Set</h3>
-            <p style="font-size:0.85rem;color:var(--text-secondary);" id="activeOrderMeta">Collector: Deniz Kaya · Total: $190.00</p>
+            <h3 style="font-size:1.25rem;" id="activeOrderTitle">Project #NR-9042 — 1x Brand Identity Suite</h3>
+            <p style="font-size:0.85rem;color:var(--text-secondary);" id="activeOrderMeta">Client: Selin Kaya — Atelier Lune · Value: $480.00</p>
           </div>
-          <span class="status-pill" id="activeStatusBadge">Status: Order Confirmed — Awaiting Proof</span>
+          <span class="status-pill"><span class="live-dot"></span> <span id="activeStatusBadge">Stage 02: Moodboard &amp; Concept Design</span></span>
         </div>
 
         <div class="stepper" id="orderStepper"></div>
+
+        <div class="telemetry-grid">
+          <div class="sprint-board">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+              <strong style="font-size:0.95rem;" id="sprintHeadline">Creative Production Progress: 50%</strong>
+              <span style="font-size:0.8rem;color:var(--accent-lime);font-weight:700;" id="sprintEta">Next Milestone: Friday, 17:00</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="sprintProgressFill" style="width: 50%;"></div>
+            </div>
+            <div class="metrics-row">
+              <div class="metric-mini"><span>Assigned Lead</span><strong id="metricLead">Art Director</strong></div>
+              <div class="metric-mini"><span>Deliverable Status</span><strong id="metricAsset">2/4 Concepts Ready</strong></div>
+              <div class="metric-mini"><span>CRM Sync</span><strong id="metricCrm">HubSpot + Live</strong></div>
+            </div>
+          </div>
+
+          <div class="live-log" id="liveLogContainer"></div>
+        </div>
       </div>
     </section>
 
-    <!-- FAQs Section -->
+    <!-- FAQs -->
     <section id="faq">
       <div class="section-head">
         <div>
           <h2>Frequently Asked Questions</h2>
-          <p>Everything you need to know about our archival editions, digital proofs, framing, and insured delivery.</p>
+          <p>How NOIR STUDIO structures creative sprints, client approvals, and digital growth campaigns.</p>
         </div>
       </div>
 
       <div class="faq-grid">
         <details class="faq-item" open>
-          <summary>What paper and ink quality do you use for prints?</summary>
-          <p>All KINETIC ARCHIVE editions are printed on 310gsm acid-free museum cotton rag paper using archival pigment inks rated for 100+ years of color permanence.</p>
+          <summary>How quickly does a branding or design sprint begin?</summary>
+          <p>Once your brief is submitted, your dedicated Creative Director reviews the scope within 4 business hours and schedules the Discovery &amp; Moodboard kickoff.</p>
         </details>
 
         <details class="faq-item">
-          <summary>How does the Digital Proof Approval step work?</summary>
-          <p>Once your order is confirmed, our studio prepares a high-resolution scale mockup and color proof within 24 hours. Printing begins only after you approve the digital proof.</p>
+          <summary>How do I unlock NOIR15 or LAUNCH20 promo codes?</summary>
+          <p>Partner discount codes are exclusive to NOIR Club members. Register a free client profile in the NOIR Club section above to unlock 15% or 20% off immediately.</p>
         </details>
 
         <details class="faq-item">
-          <summary>How do I unlock promo codes like ARCHIVE15?</summary>
-          <p>Promo codes are exclusive to Collector Club members. Simply create a free account in the Collector Club section above to unlock 15% (<code>ARCHIVE15</code>) or 20% (<code>STUDENT20</code>) discounts at checkout.</p>
+          <summary>Do we receive editable source files for design kits?</summary>
+          <p>Yes. Every deliverable includes organized Figma components, vector logo masters (SVG/EPS), and ready-to-publish social media templates.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Are editions numbered and signed?</summary>
-          <p>Yes. Limited-run editions (such as the Nocturne Series of 50) include an embossed studio stamp and a signed Certificate of Authenticity matching your edition number.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>How long does production and shipping take?</summary>
-          <p>Standard limited editions ship within 5–7 business days in reinforced, insured art tubes. Bespoke commissions take up to 10 business days including concept revisions.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Can I request a custom size or bespoke artwork?</summary>
-          <p>Yes! Select the <strong>Bespoke Commission</strong> card in our gallery to commission custom visual artwork tailored to your space, album cover, or editorial project.</p>
+          <summary>How is campaign performance tracked in marketing sprints?</summary>
+          <p>Our Full-Funnel Growth Campaign integrates lead capture forms directly into HubSpot CRM so every ad click and inquiry is tracked from first impression to closed deal.</p>
         </details>
       </div>
     </section>
   </main>
 
   <footer>
-    <strong>KINETIC ARCHIVE</strong> — Fictional Visual Art E-Commerce Prototype (MIS 109 Midterm). Purely fictional data used.
-    <button type="button" class="staff-trigger" id="footerStaffBtn">Studio Manager Login</button>
+    <strong>NOIR STUDIO</strong> — Fictional Digital Creative Agency &amp; CRM Prototype (MIS 109 Midterm). Purely fictional data used.
+    <button type="button" class="staff-trigger" id="footerStaffBtn">Agency Director Login</button>
   </footer>
 
-  <!-- PRIVATE MANAGER-ONLY CRM PORTAL MODAL -->
-  <div class="modal-backdrop" id="managerModalBackdrop">
-    <div class="manager-modal">
+  <!-- PRIVATE AGENCY DIRECTOR CRM PORTAL MODAL -->
+  <div class="modal-backdrop" id="directorModalBackdrop">
+    <div class="director-modal">
       <div class="modal-top">
         <div>
-          <span class="pill-badge" style="margin-bottom:6px;background:rgba(245,158,11,0.16);border-color:rgba(245,158,11,0.45);color:#FDE68A;">Restricted Internal Portal · Manager Access Only</span>
-          <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;">Studio CRM &amp; Order Operations</h3>
+          <span class="pill-badge" style="margin-bottom:6px;">Restricted Internal Operations · PIN Protected</span>
+          <h3 style="font-family:'Instrument Serif',serif;font-size:1.85rem;font-weight:400;">Agency Director CRM &amp; HubSpot Pipeline</h3>
         </div>
-        <button type="button" class="close-modal-btn" id="closeManagerModalBtn">Close ✕</button>
+        <button type="button" class="close-modal-btn" id="closeDirectorModalBtn">Close ✕</button>
       </div>
 
-      <!-- Step 1: Manager PIN Lock Screen -->
-      <div id="managerLockScreen" style="max-width:420px;margin:20px auto;text-align:center;">
-        <p style="color:var(--text-secondary);font-size:0.92rem;margin-bottom:16px;">This CRM pipeline contains private customer orders and internal workflow stages. Enter the Studio Manager PIN to unlock.</p>
-        <form id="managerLoginForm" style="display:flex;gap:10px;justify-content:center;">
-          <input type="password" id="managerPinInput" class="input-field" style="max-width:190px;text-align:center;letter-spacing:0.2em;font-weight:700;" placeholder="PIN (1090)" required />
+      <!-- Step 1: PIN Lock Screen -->
+      <div id="directorLockScreen" style="max-width:430px;margin:20px auto;text-align:center;">
+        <p style="color:var(--text-secondary);font-size:0.92rem;margin-bottom:16px;">This operations console contains private client briefs, deal values, and HubSpot CRM sync controls. Enter the Agency Director PIN to unlock.</p>
+        <form id="directorLoginForm" style="display:flex;gap:10px;justify-content:center;">
+          <input type="password" id="directorPinInput" class="input-field" style="max-width:190px;text-align:center;letter-spacing:0.2em;font-weight:700;" placeholder="PIN (1090)" required />
           <button type="submit" class="btn-primary">Unlock CRM</button>
         </form>
-        <p style="font-size:0.78rem;color:var(--text-secondary);margin-top:10px;">Demo Manager PIN: <strong>1090</strong> (or <strong>admin</strong>)</p>
-        <p id="managerPinError" style="color:#FCA5A5;font-size:0.82rem;margin-top:8px;"></p>
+        <p style="font-size:0.78rem;color:var(--text-secondary);margin-top:10px;">Demo Director PIN: <strong>1090</strong> (or <strong>admin</strong>)</p>
+        <p id="directorPinError" style="color:#FCA5A5;font-size:0.82rem;margin-top:8px;"></p>
       </div>
 
       <!-- Step 2: Unlocked Private CRM View -->
-      <div id="managerDashboard" style="display:none;">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
-          <p style="font-size:0.86rem;color:var(--text-secondary);">All storefront checkouts route here privately. Move any order forward to update the customer's live tracker.</p>
-          <button type="button" class="remove-btn" id="lockManagerBtn">Lock Portal 🔒</button>
+      <div id="directorDashboard" style="display:none;">
+        <div class="hubspot-box">
+          <div>
+            <strong style="color:#FF7A59;">External HubSpot CRM Lead Sync (Optional Live Form Link):</strong>
+            <div style="color:var(--text-secondary);font-size:0.79rem;">Paste your free HubSpot Form share URL below to open/forward new client briefs directly into HubSpot Contacts &amp; Deals.</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-grow:1;max-width:440px;">
+            <input type="url" id="hubspotFormUrl" class="input-field" placeholder="https://share.hsforms.com/..." />
+            <button type="button" class="apply-btn" id="saveHubspotBtn">Save</button>
+          </div>
         </div>
 
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;">
-          <input type="text" id="webhookUrl" class="input-field" style="max-width:540px;" placeholder="Optional: Bitrix24 Inbound Webhook URL (https://.../rest/1/xxx/crm.deal.add.json)" />
-          <span id="webhookStatus" style="font-size:0.8rem;color:#6EE7B7;align-self:center;">Private Internal CRM Active</span>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
+          <p style="font-size:0.86rem;color:var(--text-secondary);">Advancing a project stage below broadcasts instantaneously to the client's live sprint tracker.</p>
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="remove-btn" id="resetDemoBtn">Reset Pipeline</button>
+            <button type="button" class="remove-btn" id="lockDirectorBtn">Lock Console 🔒</button>
+          </div>
         </div>
 
         <div class="crm-list" id="crmList"></div>
@@ -1145,50 +1278,189 @@
   </div>
 
   <script>
+    const STORAGE_KEY = 'noir_studio_crm_pipeline_v1';
+    const HS_URL_KEY = 'noir_studio_hubspot_url';
+    const syncChannel = ('BroadcastChannel' in window) ? new BroadcastChannel('noir_studio_sync') : null;
+
     let isLoggedIn = false;
     let currentMember = null;
-    let isManagerUnlocked = false;
+    let isDirectorUnlocked = false;
 
     let cart = [
-      { id: 'cinema', name: 'Cinema Frames Set', format: '3x A3 Cotton Rag Set', price: 190, qty: 1 }
+      { id: 'branding', name: 'Brand Identity Suite', tier: 'Core Identity Sprint (7 Days)', price: 480, qty: 1 }
     ];
     let discountRate = 0;
-    let activeCode = '';
 
     const stages = [
-      { name: 'Order Confirmed', badge: 'Status: Order Confirmed', desc: 'Order received & queued for studio review.' },
-      { name: 'Awaiting Proof Approval', badge: 'Status: Order Confirmed — Awaiting Proof', desc: 'Digital print mockup sent to collector.' },
-      { name: 'Archival Printing', badge: 'Status: In Studio Production', desc: 'Printing on 310gsm cotton rag paper.' },
-      { name: 'Dispatched', badge: 'Status: Shipped via Art Courier', desc: 'Insured art tube courier tracking active.' }
+      {
+        name: 'Discovery & Brief',
+        badge: 'Stage 01: Discovery & Brief Intake',
+        desc: 'Brand audit, target audience & brief alignment.',
+        pct: '25%',
+        headline: 'Creative Production Progress: 25%',
+        eta: 'Kickoff Call: Today, 16:00',
+        lead: 'Brand Strategist',
+        asset: 'Brief Verified'
+      },
+      {
+        name: 'Concept & Visual Design',
+        badge: 'Stage 02: Moodboard & Concept Design',
+        desc: 'Art direction, typography & visual systems.',
+        pct: '50%',
+        headline: 'Creative Production Progress: 50%',
+        eta: 'Concept Review: Friday, 17:00',
+        lead: 'Art Director',
+        asset: '2/4 Concepts Ready'
+      },
+      {
+        name: 'Client Review & Polish',
+        badge: 'Stage 03: Client Feedback & Refinement',
+        desc: 'Interactive Figma prototype & revision round.',
+        pct: '75%',
+        headline: 'Creative Production Progress: 75%',
+        eta: 'Final Approval: Monday, 14:00',
+        lead: 'Senior Designer',
+        asset: 'Figma Deck Shared'
+      },
+      {
+        name: 'Campaign Launch & Handover',
+        badge: 'Stage 04: Delivered & Live in Market',
+        desc: 'Master files delivered & growth ads live.',
+        pct: '100%',
+        headline: 'Creative Production Progress: 100% Complete',
+        eta: 'Status: Live & Delivered',
+        lead: 'Growth Lead',
+        asset: 'All Masters Live'
+      }
     ];
 
-    // Private manager-only database (not rendered publicly on storefront)
-    let crmDeals = [
-      { id: 'KA-4821', client: 'Deniz Kaya', email: 'deniz.kaya@example.com', item: '1x Cinema Frames Set', total: '$190.00', stageIdx: 1 },
-      { id: 'KA-4819', client: 'Kuzey Demir', email: 'kuzey.demir@example.com', item: '1x Bespoke Commission', total: '$340.00', stageIdx: 2 },
-      { id: 'KA-4815', client: 'Selin Arslan', email: 'selin.arslan@example.com', item: '1x Nocturne Series', total: '$120.00', stageIdx: 3 }
+    const defaultDeals = [
+      {
+        id: 'NR-9042',
+        client: 'Selin Kaya — Atelier Lune',
+        email: 'selin@atelierlune.example.com',
+        item: '1x Brand Identity Suite',
+        brief: 'Minimalist skincare launch: brand identity + 18 Instagram launch assets',
+        total: '$480.00',
+        stageIdx: 1,
+        logs: [
+          { time: 'Just now', msg: 'Art Director uploaded 2 visual direction boards to Figma.' },
+          { time: '20 mins ago', msg: 'Brief #NR-9042 logged into NOIR STUDIO CRM.' }
+        ]
+      },
+      {
+        id: 'NR-9039',
+        client: 'Kaan Demir — Pulse Audio',
+        email: 'kaan@pulseaudio.example.com',
+        item: '1x Full-Funnel Growth Campaign',
+        brief: 'TikTok & Meta paid launch campaign for wireless studio headphones',
+        total: '$650.00',
+        stageIdx: 2,
+        logs: [
+          { time: '1 hr ago', msg: '6 ad creative variants sent for client sign-off.' }
+        ]
+      },
+      {
+        id: 'NR-9035',
+        client: 'Mira Arslan — Studio Sol',
+        email: 'mira@studiosol.example.com',
+        item: '1x Social & Creator Design Kit',
+        brief: 'Creator media kit + 18 modular Instagram carousel templates',
+        total: '$290.00',
+        stageIdx: 3,
+        logs: [
+          { time: '3 hrs ago', msg: 'Final Figma library & brand assets handed over.' }
+        ]
+      }
     ];
 
-    // Tracks only the current customer's own order for the public status bar
-    let customerOwnOrder = crmDeals[0];
+    function loadDeals() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(defaultDeals));
+    }
+
+    let crmDeals = loadDeals();
+    let activeOrderId = crmDeals[0].id;
+
+    function broadcastState(eventMsg) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(crmDeals));
+      } catch (e) {}
+      if (syncChannel) {
+        syncChannel.postMessage({ type: 'SYNC_NOIR', deals: crmDeals, activeOrderId, eventMsg });
+      }
+    }
+
+    if (syncChannel) {
+      syncChannel.onmessage = (event) => {
+        if (event.data && event.data.type === 'SYNC_NOIR') {
+          crmDeals = event.data.deals;
+          if (event.data.activeOrderId) activeOrderId = event.data.activeOrderId;
+          renderClientTracker();
+          renderDirectorCRM();
+          if (event.data.eventMsg) showToast(event.data.eventMsg);
+        }
+      };
+    }
+
+    window.addEventListener('storage', (e) => {
+      if (e.key === STORAGE_KEY && e.newValue) {
+        crmDeals = JSON.parse(e.newValue);
+        renderClientTracker();
+        renderDirectorCRM();
+        showToast('Live Sprint Status Updated!');
+      }
+    });
 
     function showToast(text) {
       const toast = document.getElementById('toast');
       toast.textContent = text;
       toast.classList.add('show');
-      setTimeout(() => toast.classList.remove('show'), 2600);
+      setTimeout(() => toast.classList.remove('show'), 2900);
     }
 
-    function addToCart(key, name, price, selectId) {
-      const format = document.getElementById(selectId).value;
-      const existing = cart.find(item => item.name === name && item.format === format);
+    function filterGoal(goal, btnEl) {
+      document.querySelectorAll('.goal-btn').forEach(b => b.classList.remove('active'));
+      btnEl.classList.add('active');
+
+      const cards = {
+        branding: document.getElementById('card-branding'),
+        design: document.getElementById('card-design'),
+        marketing: document.getElementById('card-marketing')
+      };
+      Object.values(cards).forEach(c => c.classList.remove('highlighted'));
+
+      const hint = document.getElementById('goalHint');
+      if (goal === 'branding') {
+        cards.branding.classList.add('highlighted');
+        hint.textContent = 'Recommended: Brand Identity Suite ($480) — builds your visual foundation from scratch.';
+      } else if (goal === 'design') {
+        cards.design.classList.add('highlighted');
+        hint.textContent = 'Recommended: Social & Creator Design Kit ($290) — modular templates & media kit.';
+      } else if (goal === 'marketing') {
+        cards.marketing.classList.add('highlighted');
+        hint.textContent = 'Recommended: Full-Funnel Growth Campaign ($650) — paid ads & conversion tracking.';
+      } else {
+        hint.textContent = 'Showing all core NOIR STUDIO disciplines.';
+      }
+    }
+
+    function addToScope(key, name, price, selectId) {
+      const tier = document.getElementById(selectId).value;
+      const existing = cart.find(item => item.name === name && item.tier === tier);
       if (existing) {
         existing.qty += 1;
       } else {
-        cart.push({ id: key, name, format, price, qty: 1 });
+        cart.push({ id: key, name, tier, price, qty: 1 });
       }
       renderCart();
-      showToast(`Added "${name}" to your Archive Bag!`);
+      showToast(`Added "${name}" to Project Scope!`);
     }
 
     function updateQty(index, delta) {
@@ -1215,15 +1487,15 @@
         regForm.style.display = 'none';
         activeBox.style.display = 'block';
         document.getElementById('memberWelcome').textContent = `Signed in as ${currentMember.name} (${currentMember.email})`;
-        navStatus.textContent = `Member: ${currentMember.name}`;
+        navStatus.textContent = `Client: ${currentMember.name.split(' ')[0]}`;
         document.getElementById('clientName').value = currentMember.name;
         document.getElementById('clientEmail').value = currentMember.email;
 
         lockNotice.style.display = 'none';
         promoInput.disabled = false;
         applyBtn.disabled = false;
-        promoMsg.style.color = '#93C5FD';
-        promoMsg.textContent = 'Collector Club unlocked! Click Apply to activate ARCHIVE15 or STUDENT20.';
+        promoMsg.style.color = '#7DD3FC';
+        promoMsg.textContent = 'NOIR Club unlocked! Click Apply to activate NOIR15 or LAUNCH20.';
       } else {
         regForm.style.display = 'grid';
         activeBox.style.display = 'none';
@@ -1233,9 +1505,8 @@
         promoInput.disabled = true;
         applyBtn.disabled = true;
         discountRate = 0;
-        activeCode = '';
         promoMsg.style.color = '#FDE68A';
-        promoMsg.textContent = 'Sign in to Collector Club to apply coupon codes.';
+        promoMsg.textContent = 'Sign in to NOIR Club to activate discount codes.';
       }
       renderCart();
     }
@@ -1244,31 +1515,27 @@
       const msg = document.getElementById('promoMsg');
       if (!isLoggedIn) {
         discountRate = 0;
-        activeCode = '';
         msg.style.color = '#FCA5A5';
-        msg.textContent = 'Please create a Collector Account above before applying a coupon.';
+        msg.textContent = 'Create a NOIR Club client profile above before applying a code.';
         renderCart();
         return;
       }
 
       const code = document.getElementById('promoInput').value.trim().toUpperCase();
-      if (code === 'ARCHIVE15') {
+      if (code === 'NOIR15') {
         discountRate = 0.15;
-        activeCode = 'ARCHIVE15';
         msg.style.color = '#6EE7B7';
-        msg.textContent = 'Code ARCHIVE15 active — 15% member discount applied!';
-        showToast('15% Collector Discount Applied!');
-      } else if (code === 'STUDENT20') {
+        msg.textContent = 'Code NOIR15 active — 15% partner discount applied!';
+        showToast('15% NOIR Club Discount Applied!');
+      } else if (code === 'LAUNCH20') {
         discountRate = 0.20;
-        activeCode = 'STUDENT20';
         msg.style.color = '#6EE7B7';
-        msg.textContent = 'Code STUDENT20 active — 20% academic showcase discount applied!';
-        showToast('20% Student Discount Applied!');
+        msg.textContent = 'Code LAUNCH20 active — 20% founder launch discount applied!';
+        showToast('20% Launch Discount Applied!');
       } else {
         discountRate = 0;
-        activeCode = '';
         msg.style.color = '#FCA5A5';
-        msg.textContent = 'Invalid code. Try ARCHIVE15 or STUDENT20.';
+        msg.textContent = 'Invalid code. Try NOIR15 or LAUNCH20.';
       }
       renderCart();
     }
@@ -1279,13 +1546,13 @@
       document.getElementById('bagCount').textContent = totalItems;
 
       if (cart.length === 0) {
-        container.innerHTML = '<div style="color:#B4B0C8;font-size:0.88rem;">Your archive bag is empty. Add an edition above.</div>';
+        container.innerHTML = '<div style="color:#A1A1B5;font-size:0.88rem;">Your project scope is empty. Add an agency package above.</div>';
       } else {
         container.innerHTML = cart.map((item, idx) => `
           <div class="cart-item">
             <div class="cart-item-info">
               <h5>${item.name}</h5>
-              <span>${item.format} · $${item.price.toFixed(2)} each</span>
+              <span>${item.tier} · $${item.price.toFixed(2)}</span>
             </div>
             <div class="qty-controls">
               <button type="button" class="qty-btn" onclick="updateQty(${idx}, -1)">-</button>
@@ -1298,7 +1565,7 @@
       }
 
       let subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-      if (document.getElementById('frameAddon').checked && cart.length > 0) subtotal += 45;
+      if (document.getElementById('rushAddon').checked && cart.length > 0) subtotal += 95;
 
       const effectiveRate = isLoggedIn ? discountRate : 0;
       const discount = subtotal * effectiveRate;
@@ -1309,19 +1576,25 @@
       document.getElementById('totalVal').textContent = '$' + total.toFixed(2);
     }
 
-    function renderCustomerOrderTracker() {
-      const active = customerOwnOrder;
+    function renderClientTracker() {
+      const active = crmDeals.find(d => d.id === activeOrderId) || crmDeals[0];
       const st = stages[active.stageIdx];
-      document.getElementById('activeOrderTitle').textContent = `Order #${active.id} — ${active.item}`;
-      document.getElementById('activeOrderMeta').textContent = `Collector: ${active.client} · Total: ${active.total}`;
+      document.getElementById('activeOrderTitle').textContent = `Project #${active.id} — ${active.item}`;
+      document.getElementById('activeOrderMeta').textContent = `Client: ${active.client} · Value: ${active.total}`;
       document.getElementById('activeStatusBadge').textContent = st.badge;
+
+      document.getElementById('sprintHeadline').textContent = st.headline;
+      document.getElementById('sprintEta').textContent = st.eta;
+      document.getElementById('sprintProgressFill').style.width = st.pct;
+      document.getElementById('metricLead').textContent = st.lead;
+      document.getElementById('metricAsset').textContent = st.asset;
 
       const stepper = document.getElementById('orderStepper');
       stepper.innerHTML = stages.map((s, idx) => {
         let cls = 'step-node';
-        let label = `Stage 0${idx + 1} · Pending`;
-        if (idx < active.stageIdx) { cls += ' done'; label = `Stage 0${idx + 1} · Completed`; }
-        else if (idx === active.stageIdx) { cls += ' active'; label = `Stage 0${idx + 1} · Current`; }
+        let label = `Phase 0${idx + 1} · Upcoming`;
+        if (idx < active.stageIdx) { cls += ' done'; label = `Phase 0${idx + 1} · Approved`; }
+        else if (idx === active.stageIdx) { cls += ' active'; label = `Phase 0${idx + 1} · Active Sprint`; }
         return `
           <div class="${cls}">
             <div class="step-tag">${label}</div>
@@ -1330,10 +1603,22 @@
           </div>
         `;
       }).join('');
+
+      const logContainer = document.getElementById('liveLogContainer');
+      const logs = active.logs || [];
+      logContainer.innerHTML = `
+        <div style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-secondary);">Live Agency &amp; CRM Activity Feed</div>
+        ${logs.slice(0, 3).map(l => `
+          <div class="log-entry">
+            <div class="log-time">${l.time}</div>
+            <div>${l.msg}</div>
+          </div>
+        `).join('')}
+      `;
     }
 
-    function renderPrivateCRM() {
-      if (!isManagerUnlocked) return;
+    function renderDirectorCRM() {
+      if (!isDirectorUnlocked) return;
       const crmList = document.getElementById('crmList');
       crmList.innerHTML = crmDeals.map((d, idx) => `
         <div class="crm-card">
@@ -1341,126 +1626,163 @@
             <span>#${d.id} · ${d.client}</span>
             <span class="stage-badge">${stages[d.stageIdx].name}</span>
           </div>
-          <div style="color:var(--text-secondary);font-size:0.8rem;margin-bottom:4px;">${d.email}</div>
-          <div style="color:var(--text-primary);">${d.item} · <strong>${d.total}</strong></div>
-          <button type="button" class="advance-btn" onclick="advanceDeal(${idx})">Advance Stage →</button>
+          <div style="color:var(--text-secondary);font-size:0.79rem;margin-bottom:4px;">${d.email}</div>
+          <div style="color:var(--text-primary);margin-bottom:4px;">${d.item} · <strong>${d.total}</strong></div>
+          <div style="color:var(--text-secondary);font-size:0.77rem;font-style:italic;">"${d.brief || 'Agency sprint brief'}"</div>
+          <button type="button" class="advance-btn" onclick="advanceDeal(${idx})">Advance Sprint &amp; Sync Client →</button>
         </div>
       `).join('');
     }
 
     function advanceDeal(idx) {
       crmDeals[idx].stageIdx = (crmDeals[idx].stageIdx + 1) % stages.length;
-      renderPrivateCRM();
-      renderCustomerOrderTracker();
-      showToast(`Order #${crmDeals[idx].id} moved to "${stages[crmDeals[idx].stageIdx].name}"`);
+      const nowTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      const newStageName = stages[crmDeals[idx].stageIdx].name;
+      if (!crmDeals[idx].logs) crmDeals[idx].logs = [];
+      crmDeals[idx].logs.unshift({
+        time: `Live · ${nowTime}`,
+        msg: `Agency Director moved project to "${newStageName}".`
+      });
+
+      activeOrderId = crmDeals[idx].id;
+      renderDirectorCRM();
+      renderClientTracker();
+      broadcastState(`Project #${crmDeals[idx].id} moved to "${newStageName}"`);
+      showToast(`Synced: #${crmDeals[idx].id} → ${newStageName}`);
     }
 
-    function openManagerModal() {
-      document.getElementById('managerModalBackdrop').classList.add('open');
-      if (isManagerUnlocked) {
-        document.getElementById('managerLockScreen').style.display = 'none';
-        document.getElementById('managerDashboard').style.display = 'block';
-        renderPrivateCRM();
+    function openDirectorModal() {
+      document.getElementById('directorModalBackdrop').classList.add('open');
+      const savedHs = localStorage.getItem(HS_URL_KEY) || '';
+      document.getElementById('hubspotFormUrl').value = savedHs;
+
+      if (isDirectorUnlocked) {
+        document.getElementById('directorLockScreen').style.display = 'none';
+        document.getElementById('directorDashboard').style.display = 'block';
+        renderDirectorCRM();
       } else {
-        document.getElementById('managerLockScreen').style.display = 'block';
-        document.getElementById('managerDashboard').style.display = 'none';
-        document.getElementById('managerPinInput').value = '';
-        document.getElementById('managerPinError').textContent = '';
+        document.getElementById('directorLockScreen').style.display = 'block';
+        document.getElementById('directorDashboard').style.display = 'none';
+        document.getElementById('directorPinInput').value = '';
+        document.getElementById('directorPinError').textContent = '';
       }
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-      document.getElementById('btn-add-nocturne').addEventListener('click', () => addToCart('nocturne', 'Nocturne Series', 120, 'opt-nocturne'));
-      document.getElementById('btn-add-cinema').addEventListener('click', () => addToCart('cinema', 'Cinema Frames Set', 190, 'opt-cinema'));
-      document.getElementById('btn-add-bespoke').addEventListener('click', () => addToCart('bespoke', 'Bespoke Commission', 340, 'opt-bespoke'));
+      document.getElementById('btn-add-branding').addEventListener('click', () => addToScope('branding', 'Brand Identity Suite', 480, 'opt-branding'));
+      document.getElementById('btn-add-design').addEventListener('click', () => addToScope('design', 'Social & Creator Design Kit', 290, 'opt-design'));
+      document.getElementById('btn-add-marketing').addEventListener('click', () => addToScope('marketing', 'Full-Funnel Growth Campaign', 650, 'opt-marketing'));
 
-      document.getElementById('frameAddon').addEventListener('change', renderCart);
+      document.getElementById('rushAddon').addEventListener('change', renderCart);
       document.getElementById('applyPromoBtn').addEventListener('click', applyPromo);
 
       document.getElementById('registerForm').addEventListener('submit', (e) => {
         e.preventDefault();
-        const name = document.getElementById('regName').value.trim() || 'Deniz Kaya';
-        const email = document.getElementById('regEmail').value.trim() || 'deniz.kaya@example.com';
+        const name = document.getElementById('regName').value.trim() || 'Selin Kaya — Atelier Lune';
+        const email = document.getElementById('regEmail').value.trim() || 'selin@atelierlune.example.com';
         isLoggedIn = true;
         currentMember = { name, email };
         syncAuthUI();
-        showToast(`Welcome ${name}! Collector Club coupons unlocked.`);
+        showToast(`Welcome ${name}! NOIR Club promo codes unlocked.`);
       });
 
       document.getElementById('logoutBtn').addEventListener('click', () => {
         isLoggedIn = false;
         currentMember = null;
         syncAuthUI();
-        showToast('Signed out — Coupon codes locked for guests.');
+        showToast('Signed out — Promo codes locked for guests.');
       });
 
-      document.getElementById('checkoutForm').addEventListener('submit', async (e) => {
+      document.getElementById('checkoutForm').addEventListener('submit', (e) => {
         e.preventDefault();
         if (cart.length === 0) {
-          showToast('Your bag is empty! Add an edition first.');
+          showToast('Your project scope is empty! Add a package first.');
           return;
         }
-        const client = document.getElementById('clientName').value.trim() || 'Fictional Collector';
-        const email = document.getElementById('clientEmail').value.trim() || 'collector@example.com';
+        const client = document.getElementById('clientName').value.trim() || 'Fictional Client';
+        const email = document.getElementById('clientEmail').value.trim() || 'client@example.com';
+        const brief = document.getElementById('clientBrief').value.trim() || 'Creative agency sprint';
         const totalStr = document.getElementById('totalVal').textContent;
-        const numericTotal = parseFloat(totalStr.replace('$', '')) || 0;
         const itemSummary = cart.map(i => `${i.qty}x ${i.name}`).join(' + ');
-        const refId = 'KA-' + Math.floor(1000 + Math.random() * 9000);
+        const refId = 'NR-' + Math.floor(1000 + Math.random() * 9000);
+        const nowTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 
-        const newOrder = { id: refId, client, email, item: itemSummary, total: totalStr, stageIdx: 0 };
-        crmDeals.unshift(newOrder);
-        customerOwnOrder = newOrder;
+        const newDeal = {
+          id: refId,
+          client,
+          email,
+          item: itemSummary,
+          brief,
+          total: totalStr,
+          stageIdx: 0,
+          logs: [
+            { time: `Live · ${nowTime}`, msg: `Brief #${refId} submitted & synced to Agency CRM.` }
+          ]
+        };
 
-        renderCustomerOrderTracker();
-        renderPrivateCRM();
-        showToast(`Order #${refId} confirmed!`);
+        crmDeals.unshift(newDeal);
+        activeOrderId = refId;
 
-        const webhook = document.getElementById('webhookUrl').value.trim();
-        const webhookStatus = document.getElementById('webhookStatus');
-        if (webhook) {
-          try {
-            const url = `${webhook}?fields[TITLE]=${encodeURIComponent(refId + ' - ' + client + ' (' + itemSummary + ')')}&fields[OPPORTUNITY]=${numericTotal}&fields[CURRENCY_ID]=USD`;
-            await fetch(url, { mode: 'no-cors' });
-            webhookStatus.textContent = `Synced ${refId} to Bitrix24 Webhook!`;
-          } catch (err) {
-            webhookStatus.textContent = 'Logged in Private CRM.';
-          }
+        renderClientTracker();
+        renderDirectorCRM();
+        broadcastState(`New Client Brief #${refId} from ${client}!`);
+        showToast(`Project #${refId} launched & synced to CRM!`);
+
+        // Optional external HubSpot Form link trigger if configured in Director Console
+        const hsUrl = localStorage.getItem(HS_URL_KEY);
+        if (hsUrl && hsUrl.startsWith('http')) {
+          window.open(hsUrl, '_blank', 'noopener');
         }
 
         document.getElementById('tracker').scrollIntoView({ behavior: 'smooth' });
       });
 
-      // Manager Portal Events
-      document.getElementById('openManagerModalBtn').addEventListener('click', openManagerModal);
-      document.getElementById('footerStaffBtn').addEventListener('click', openManagerModal);
-      document.getElementById('closeManagerModalBtn').addEventListener('click', () => {
-        document.getElementById('managerModalBackdrop').classList.remove('open');
+      // Agency Director Portal Events
+      document.getElementById('openDirectorModalBtn').addEventListener('click', openDirectorModal);
+      document.getElementById('footerStaffBtn').addEventListener('click', openDirectorModal);
+      document.getElementById('closeDirectorModalBtn').addEventListener('click', () => {
+        document.getElementById('directorModalBackdrop').classList.remove('open');
       });
 
-      document.getElementById('managerLoginForm').addEventListener('submit', (e) => {
+      document.getElementById('directorLoginForm').addEventListener('submit', (e) => {
         e.preventDefault();
-        const pin = document.getElementById('managerPinInput').value.trim();
+        const pin = document.getElementById('directorPinInput').value.trim();
         if (pin === '1090' || pin.toLowerCase() === 'admin') {
-          isManagerUnlocked = true;
-          document.getElementById('managerLockScreen').style.display = 'none';
-          document.getElementById('managerDashboard').style.display = 'block';
-          renderPrivateCRM();
-          showToast('Studio Manager CRM Unlocked');
+          isDirectorUnlocked = true;
+          document.getElementById('directorLockScreen').style.display = 'none';
+          document.getElementById('directorDashboard').style.display = 'block';
+          renderDirectorCRM();
+          showToast('Agency Director CRM Unlocked');
         } else {
-          document.getElementById('managerPinError').textContent = 'Incorrect PIN. Use 1090 to access the private CRM.';
+          document.getElementById('directorPinError').textContent = 'Incorrect PIN. Use 1090 to access the private CRM.';
         }
       });
 
-      document.getElementById('lockManagerBtn').addEventListener('click', () => {
-        isManagerUnlocked = false;
-        document.getElementById('managerDashboard').style.display = 'none';
-        document.getElementById('managerLockScreen').style.display = 'block';
-        document.getElementById('managerPinInput').value = '';
-        showToast('CRM Portal Locked');
+      document.getElementById('saveHubspotBtn').addEventListener('click', () => {
+        const url = document.getElementById('hubspotFormUrl').value.trim();
+        localStorage.setItem(HS_URL_KEY, url);
+        showToast('HubSpot CRM link saved!');
+      });
+
+      document.getElementById('lockDirectorBtn').addEventListener('click', () => {
+        isDirectorUnlocked = false;
+        document.getElementById('directorDashboard').style.display = 'none';
+        document.getElementById('directorLockScreen').style.display = 'block';
+        document.getElementById('directorPinInput').value = '';
+        showToast('Agency Director Console Locked');
+      });
+
+      document.getElementById('resetDemoBtn').addEventListener('click', () => {
+        crmDeals = JSON.parse(JSON.stringify(defaultDeals));
+        activeOrderId = crmDeals[0].id;
+        renderDirectorCRM();
+        renderClientTracker();
+        broadcastState('CRM pipeline reset to default');
+        showToast('CRM pipeline reset!');
       });
 
       syncAuthUI();
-      renderCustomerOrderTracker();
+      renderClientTracker();
     });
   </script>
 </body>
